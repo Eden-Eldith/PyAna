@@ -1,0 +1,15 @@
+14a73804609506b8ec7ca0e297cfeb3248c95ab8 2026-12-16T16:36:18Z Enhance documentation in Pyana_Code_Spec.md with insights on arithmetic coding and memory optimization strategies
+c78715cc1452b558177df6dcc917b87c808c8c5e 2026-12-16T13:33:15Z sync gitlog
+5eab083b967b0c47d1765e0539a50602199e6a38 2026-12-16T12:26:15Z Release PyAna 1.0.3 with literal arithmetic compression and selective answer decoding
+f4516ac8399304c312b1042e7394f9606dc08e8f 2026-12-16T06:19:32Z Update .gitignore and enhance documentation
+364f3231ea2219e5a37520729c9fff902e91956e 2026-12-13T17:49:20Z Add .vscode/settings.json to .gitignore
+c7642cb146d78e9f8ce87827cb752ff261b9ae55 2026-12-11T21:26:43Z Test that bare PyAna benchmarks preserve the results log
+2f49b7e861d94892365828a89f447df29a385b39 2026-12-11T21:18:25Z Release PyAna 1.0.2 with packed paths and CUDA and K10 benchmarks
+133be4f5f1be297e8839cf0f638da86e15dffd5a 2026-12-11T20:54:57Z Bump PyAna to 1.0.1
+593a6d3739863d98993602edbaf3f6bdbc2c7573 2026-12-11T20:51:58Z Use arithmetic intervals by default and bundle wordlists
+138a50739960c5304e82db85b58b177b4349db7e 2026-12-11T12:37:43Z Add arithmetic interval indexing and benchmarks
+8a3c200b61549b6ffb9755ba7e5628a9e894557b 2026-12-11T06:46:50Z Add README.md with project overview, features, and usage instructions
+31a42fe637ac32e29a3bf35548210f0b116e1970 2026-12-11T06:40:17Z Add ChatGPT interaction log for PyAna V1.0.0 with performance benchmarks and insights
+0d0df5161b79f876e762b3a25bee6d8b21c18d5f 2026-12-11T06:40:00Z Update .gitignore to include PyAna_V_1.0.0.zip
+7cdf6838e3409e9475f47b322aa73851d61acf8a 2026-12-11T06:01:53Z Implement PyAna GUI with threading, wordlist management, and anagram search functionality
+c3d0320d2e170910f72b0042bc7dba8dd83a05e7 2026-12-10T13:04:47Z Add initial files for PyAna Engine, GUI, Wordlists, and project documentation
